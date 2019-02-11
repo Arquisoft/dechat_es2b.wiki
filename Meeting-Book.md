@@ -1,0 +1,4 @@
+The development team will hold regular meetings where they will make decisions about how the project evolves. At each meeting a minute will be included in this index:
+
+# Meetings
+- [Monday, February 4, 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Monday,-February-4,-2019)
