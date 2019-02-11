@@ -2,3 +2,4 @@ El equipo de desarrollo va a hacer reuniones periódicas en las que va a tomar d
 
 # Reuniones realizadas
 - [Lunes, 4 de febrero de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-4-de-febrero-de-2019)
+- [Lunes, 11 de febrero de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-11-de-febrero-de-2019)
