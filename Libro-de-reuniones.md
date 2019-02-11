@@ -1,4 +1,4 @@
 El equipo de desarrollo va a hacer reuniones periódicas en las que va a tomar decisiones sobre cómo evoluciona el proyecto. En cada reunión se levantará un acta que se incluirá en este índice:
 
-## Reuniones realizadas
+# Reuniones realizadas
 - [Lunes, 4 de febrero de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-4-de-febrero-de-2019)
