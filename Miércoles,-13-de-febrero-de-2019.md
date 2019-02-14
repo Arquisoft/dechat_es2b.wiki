@@ -1,0 +1,1 @@
+Tercera reunión del grupo de desarrollo para decidir el lenguaje de consultas usado para manipular el formato RDF. Decidimos usar RDflex porque es más fácil y además el propietario del juego de ajedred nos recomdó usarlo.
