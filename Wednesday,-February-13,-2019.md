@@ -1,0 +1,1 @@
+Third meeting of the development group to decide the query language used to manipulate the rdf format. We decided to use RDflex becase it's easier and the owner of the chess game recomended us to use it.
