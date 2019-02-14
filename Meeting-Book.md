@@ -3,3 +3,4 @@ The development team will hold regular meetings where they will make decisions a
 # Meetings
 - [Monday, February 4, 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Monday,-February-4,-2019)
 - [Monday, February 11, 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Monday,-February-11,-2019)
+- [Wednesday, February 13, 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Wednesday,-February-13,-2019)
