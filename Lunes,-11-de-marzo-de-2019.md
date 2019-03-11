@@ -1,6 +1,6 @@
-Durante esta reunión se ha recalcado la fecha limite para el primer prototipo además de repartir el trabajo para la semana necesario para tener un proyecto funcional. 
+Throughout this meeting the limit date for the first prototype has been stressed on top of dividing the remaining work among the members to have a functional project at the week's end.
 
-# Distribución del trabajo
-Para esta semana el trabajo se distribuirá de tal forma que todo quede acabado para el dia de la entrega del primer prototipo; sobre Tomás recae la responabilidad sobre la parte de contactos que queda, sobre Enol la de crear los ficheros y carpetas necesarios para la conversación y sobre Andrés la del envio de información
+# Work Distribution
+This week's job will be confronted in such a way that everything is finished for the limit date for the first prototype; the responsibility of the remaining parts of the contacts falls upon Tomas, while Enol takes care of creating the archives and folders needed for a conversation and Andres works with the sending of information.
 
--[Explicación más detallada](https://github.com/Arquisoft/dechat_es2b/issues/44)
+-[Most detailed explanation (Spanish only)](https://github.com/Arquisoft/dechat_es2b/issues/44)
