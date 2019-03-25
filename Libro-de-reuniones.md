@@ -9,3 +9,4 @@ El equipo de desarrollo va a hacer reuniones periódicas en las que va a tomar d
 - [Lunes, 25 de febrero de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-25-de-febrero-de-2019)
 - [Martes, 5 de Marzo de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Martes,-5-de-Marzo-de-2019)
 - [Lunes, 11 de marzo de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-11-de-marzo-de-2019)
+- [Lunes, 25 de marzo de 2019](https://github.com/Arquisoft/dechat_es2b/wiki/Lunes,-25-de-marzo-de-2019)
