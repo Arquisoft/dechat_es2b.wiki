@@ -1,4 +1,3 @@
-[[section-architecture-constraints]]
 
 .Arquitecture constraints with explanation
 [width="80%",cols="^1e,3",frame="topbot",options="header"]
