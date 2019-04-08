@@ -1,0 +1,33 @@
+[[section-building-block-view]]
+
+=== Scope & Context
+
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/Diagram%202019-04-01%2014-22-12.png[Overview]
+
+- As the app is independent from an external server (since the only one it uses is the one that the app is deployed in, the contact's notwithstanding) we can present the app this way. The users will interact with other users without a server in the middle so they only have to worry about the connection among themselves
+
+=== Level 1
+
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/Diagram%202019-04-01%2014-09-13.png[Level 1]
+
+- Repository is responsible of:
+
+ + Adding messages to the POD. 
+ 
+ + Gets the Contacts of the user. 
+ 
+ + Gets the messages between the user and their contacts.
+ 
+ + Login out the user.
+
+- Services can be divided into: account, contact, message and login.
+
+- From the external libraries that are used the most remarkable among them are N3 for RDF and Solid-file-client to manage the data.
+
+=== Level 2
+
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/Diagram%202019-04-05%2015-18-00.png[Level 2]
+
+- Mock_Repository is a Repository spacifically made to test the aplication in a local enviroment while Pod_Repository is for online purposes.
+
+- Within Component we find Component.ts (Component), Component.html (HTML), Component.css (CSS) along with Message and Messages, Contact and Contacts and Module.
