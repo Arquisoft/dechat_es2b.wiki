@@ -1,0 +1,16 @@
+[[section-quality-scenarios]]
+
+=== Quality Tree
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/10_quality_tree.png[ATAM Tree]
+
+=== Quality Scenarios
+
+- As a message from a contact arrives:
+
+ + The app should show it if the user is on the conversation.
+
+ + The app should alert the user that a new message has arrived if they are not on the conversation.
+
+- As the user adds another user as a contact:
+
+ + The app should open a conversation with said contact to begin to send messages.
