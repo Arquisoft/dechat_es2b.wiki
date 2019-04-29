@@ -2,13 +2,13 @@
 
 === Scope & Context
 
-image::../images/blackBoxDiagram.png[Overview]
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/blackBoxDiagram.png[Overview]
 
 - As the app is independent from an external server (since the only one it uses is the one that the app is deployed in, the contact's notwithstanding) we can present the app this way. The users will interact with other users without a server in the middle so they only have to worry about the connection among themselves
 
 === Level 1
 
-image::../images/whiteBoxLevel1.png[Level 1]
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/whiteBoxLevel1.png[Level 1]
 
 - Repository is responsible of:
 
@@ -40,7 +40,7 @@ image::../images/whiteBoxLevel1.png[Level 1]
 
 === Level 2
 
-image::../images/whiteBoxDiagramLevel2.png[Level 2]
+image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/whiteBoxDiagramLevel2.png[Level 2]
 
 - Mock_Repository is a Repository specifically made to test the application in a local environment while Pod_Repository is for online purposes.
 
