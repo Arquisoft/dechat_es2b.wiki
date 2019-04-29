@@ -1,5 +1,6 @@
 [[section-glossary]]
 
+
 [options="header"]
 |===
 | Term         | Definition
