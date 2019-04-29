@@ -2,12 +2,12 @@
 
 === Business Context
 
-image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/business-context.png[Business context representation]
+image::../images/business-context.png[Business context representation]
 
 Each figure marked as "Extern" mean to be an external resource. The label "System" represents the application and the users' label the people who use it.
 
 === Technical Context
-image::https://github.com/Arquisoft/dechat_es2b/blob/master/doc/raw/images/technical-context.png[Technical context representation]
+image::../images/technical-context.png[Technical context representation]
 
 The authentication is made using a request to a SOLID server choosed by the user. The rest of the information (contacts, messages...) are placed in the POD which is in the SOLID server too.
 
